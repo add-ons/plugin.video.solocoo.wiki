@@ -16,3 +16,18 @@ This is a wiki-space to collaborate on the development of a Kodi add-on that sup
 [VAIBR](https://livetv.vaibr.nl/) (NL).
 
 **This volunteer project is not endorsed by Stream Group, M7 Group or any of the mentioned brands.**
+
+The Solocoo project is the main codebase that exports to the following Kodi add-on projects:
+- plugin.video.canaldigitaal
+- plugin.video.focussat
+- plugin.video.hdaustria
+- plugin.video.m7de
+- plugin.video.nextgentel
+- plugin.video.online.nl
+- plugin.video.skylink.cz
+- plugin.video.skylink.sk
+- plugin.video.teleplaza
+- plugin.video.trined
+- [plugin.video.tvvlaanderen](https://github.com/add-ons.plugin.video.tvvlaanderen)
+- plugin.video.upcdirect
+- plugin.video.vaibr
