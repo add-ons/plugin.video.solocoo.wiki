@@ -1,6 +1,6 @@
 # Solocoo Kodi add-ons
 This is a wiki-space to collaborate on the development of a Kodi add-on that supports any Solocoo-hosted VOD provider, including:
-[Canal Digital](https://livetv.canaldigitaal.nl/) (NL),
+[Canal Digitaal](https://livetv.canaldigitaal.nl/) (NL),
 [Focus Sat](https://livetv.focussat.ro/) (RO),
 [HD Austria](https://livetv.hdaustria.at/) (AT),
 [M7](https://www.m7deutschland.de/) (DE),
