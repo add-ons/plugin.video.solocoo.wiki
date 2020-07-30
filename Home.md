@@ -28,6 +28,6 @@ The Solocoo project is the main codebase that exports to the following Kodi add-
 - plugin.video.skylink.sk
 - plugin.video.teleplaza
 - plugin.video.trined
-- [plugin.video.tvvlaanderen](https://github.com/add-ons.plugin.video.tvvlaanderen)
+- [plugin.video.tvvlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen)
 - plugin.video.upcdirect
 - plugin.video.vaibr
